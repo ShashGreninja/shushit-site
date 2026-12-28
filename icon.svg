@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shushit">
+  <title>Shushit</title>
+  <rect width="64" height="64" rx="17"/>
+  <path transform="translate(7.6 3.025) scale(1.22)" d="M3 15Q20 31 37 15M20 23V32.5M9.5 20.5L5.5 27.5M30.5 20.5L34.5 27.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/>
+</svg>

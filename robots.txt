@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shashgreninja.github.io/shushit-site/sitemap.xml
